@@ -15,12 +15,12 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.2.31",
-          "buildVersion": "131",
-          "date": "2026-12-10T20:58:17.413000+00:00",
-          "localizedDescription": "Kaynak commit 760f055: iOS: cookie penceresi ana iş parçacığında açılır",
-          "downloadURL": "https://github.com/salihkahveci090/yonetim-masasi-zeus/releases/download/v0.2.31/YonetimMasasi-Native-0.2.31.ipa",
-          "size": 2347720,
+          "version": "0.2.32",
+          "buildVersion": "132",
+          "date": "2026-12-10T21:55:06.781000+00:00",
+          "localizedDescription": "Kaynak commit 12e0576: iOS: harman görsel dil, gömülü yazı tipleri, iOS 26'da cam alt çubuk ve başlık, mürekkep iPad menüsü",
+          "downloadURL": "https://github.com/salihkahveci090/yonetim-masasi-zeus/releases/download/v0.2.32/YonetimMasasi-Native-0.2.32.ipa",
+          "size": 2571736,
           "minOSVersion": "17.0"
         }
       ],

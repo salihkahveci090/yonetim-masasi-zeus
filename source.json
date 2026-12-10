@@ -15,12 +15,12 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.2.27",
-          "buildVersion": "127",
-          "date": "2026-11-25T07:53:47.918000+00:00",
-          "localizedDescription": "Kaynak commit 7a4b973: Sürüm 1.12.39: bütün saatler Türkiye saatiyle, Android 0.19.1",
-          "downloadURL": "https://github.com/salihkahveci090/yonetim-masasi-zeus/releases/download/v0.2.27/YonetimMasasi-Native-0.2.27.ipa",
-          "size": 2355756,
+          "version": "0.2.31",
+          "buildVersion": "131",
+          "date": "2026-12-10T20:58:17.413000+00:00",
+          "localizedDescription": "Kaynak commit 760f055: iOS: cookie penceresi ana iş parçacığında açılır",
+          "downloadURL": "https://github.com/salihkahveci090/yonetim-masasi-zeus/releases/download/v0.2.31/YonetimMasasi-Native-0.2.31.ipa",
+          "size": 2347720,
           "minOSVersion": "17.0"
         }
       ],

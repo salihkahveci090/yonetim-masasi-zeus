@@ -15,12 +15,12 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.2.34",
-          "buildVersion": "134",
-          "date": "2026-12-10T23:17:09.237000+00:00",
-          "localizedDescription": "Kaynak commit f2b64df: Telefonlara anlık senkron (member/changes bekleyen uç, iOS ve Android dinleyici); yorum beğenme başlangıç zamanı boşken hiç çalışmıyordu, ilk turda kaydedilir",
-          "downloadURL": "https://github.com/salihkahveci090/yonetim-masasi-zeus/releases/download/v0.2.34/YonetimMasasi-Native-0.2.34.ipa",
-          "size": 2601970,
+          "version": "0.2.36",
+          "buildVersion": "136",
+          "date": "2026-12-11T22:45:55.826000+00:00",
+          "localizedDescription": "Kaynak commit 7764ab1: iOS 0.2.23: merkez hesabı etiketi ve gizli silme düğmesi",
+          "downloadURL": "https://github.com/salihkahveci090/yonetim-masasi-zeus/releases/download/v0.2.36/YonetimMasasi-Native-0.2.36.ipa",
+          "size": 2601707,
           "minOSVersion": "17.0"
         }
       ],

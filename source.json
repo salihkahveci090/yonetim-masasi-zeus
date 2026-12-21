@@ -15,12 +15,12 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.2.48",
-          "buildVersion": "148",
-          "date": "2026-12-21T01:52:59.280000+00:00",
-          "localizedDescription": "Kaynak commit c20afb5: iOS: onay penceresinden gelen işlem ikinci kez sorulmaz",
-          "downloadURL": "https://github.com/salihkahveci090/yonetim-masasi-zeus/releases/download/v0.2.48/YonetimMasasi-Native-0.2.48.ipa",
-          "size": 3385070,
+          "version": "0.2.49",
+          "buildVersion": "149",
+          "date": "2026-12-21T10:21:31.928000+00:00",
+          "localizedDescription": "Kaynak commit 779f413: Sistem sağlığı kartı, haftalık önbellek temizliği, iptal nedenleri, panelde tek Ayarlar sayfası ve onay sayıları, iPad yan menüsü",
+          "downloadURL": "https://github.com/salihkahveci090/yonetim-masasi-zeus/releases/download/v0.2.49/YonetimMasasi-Native-0.2.49.ipa",
+          "size": 3413066,
           "minOSVersion": "17.0"
         }
       ],

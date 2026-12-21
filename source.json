@@ -15,12 +15,12 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.2.47",
-          "buildVersion": "147",
-          "date": "2026-12-21T01:48:45.324000+00:00",
-          "localizedDescription": "Kaynak commit d1d2e17: iOS: geri kaydırma ekran kenarı tanıyıcısıyla",
-          "downloadURL": "https://github.com/salihkahveci090/yonetim-masasi-zeus/releases/download/v0.2.47/YonetimMasasi-Native-0.2.47.ipa",
-          "size": 3385259,
+          "version": "0.2.48",
+          "buildVersion": "148",
+          "date": "2026-12-21T01:52:59.280000+00:00",
+          "localizedDescription": "Kaynak commit c20afb5: iOS: onay penceresinden gelen işlem ikinci kez sorulmaz",
+          "downloadURL": "https://github.com/salihkahveci090/yonetim-masasi-zeus/releases/download/v0.2.48/YonetimMasasi-Native-0.2.48.ipa",
+          "size": 3385070,
           "minOSVersion": "17.0"
         }
       ],

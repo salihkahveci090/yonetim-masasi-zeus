@@ -15,12 +15,12 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.2.42",
-          "buildVersion": "142",
-          "date": "2026-12-21T01:09:07.514000+00:00",
-          "localizedDescription": "Kaynak commit 983be86: iOS 5. sürüm: masaüstü yorum geçmişi, son hareketler, Facebook takip durumu ve liste aramaları",
-          "downloadURL": "https://github.com/salihkahveci090/yonetim-masasi-zeus/releases/download/v0.2.42/YonetimMasasi-Native-0.2.42.ipa",
-          "size": 3356628,
+          "version": "0.2.45",
+          "buildVersion": "145",
+          "date": "2026-12-21T01:35:17.539000+00:00",
+          "localizedDescription": "Kaynak commit eb988cc: iOS: Ayarlar ve Sistem birleşti, yorum kurallarında sayfalama",
+          "downloadURL": "https://github.com/salihkahveci090/yonetim-masasi-zeus/releases/download/v0.2.45/YonetimMasasi-Native-0.2.45.ipa",
+          "size": 3379758,
           "minOSVersion": "17.0"
         }
       ],

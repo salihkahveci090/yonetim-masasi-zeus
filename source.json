@@ -15,12 +15,12 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.2.36",
-          "buildVersion": "136",
-          "date": "2026-12-11T22:45:55.826000+00:00",
-          "localizedDescription": "Kaynak commit 7764ab1: iOS 0.2.23: merkez hesabı etiketi ve gizli silme düğmesi",
-          "downloadURL": "https://github.com/salihkahveci090/yonetim-masasi-zeus/releases/download/v0.2.36/YonetimMasasi-Native-0.2.36.ipa",
-          "size": 2601707,
+          "version": "0.2.37",
+          "buildVersion": "137",
+          "date": "2026-12-20T23:59:55.660000+00:00",
+          "localizedDescription": "Kaynak commit 173f258: iOS sahip modu: Masa, Onay masası ve tam yetkili Hesaplar",
+          "downloadURL": "https://github.com/salihkahveci090/yonetim-masasi-zeus/releases/download/v0.2.37/YonetimMasasi-Native-0.2.37.ipa",
+          "size": 2784503,
           "minOSVersion": "17.0"
         }
       ],

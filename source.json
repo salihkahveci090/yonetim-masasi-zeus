@@ -15,12 +15,12 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.2.40",
-          "buildVersion": "140",
-          "date": "2026-12-21T00:33:10.598000+00:00",
-          "localizedDescription": "Kaynak commit 2052d79: iOS: onay pencereli işlemlerde de son onay, AI üretimi de onay sorar",
-          "downloadURL": "https://github.com/salihkahveci090/yonetim-masasi-zeus/releases/download/v0.2.40/YonetimMasasi-Native-0.2.40.ipa",
-          "size": 3090138,
+          "version": "0.2.41",
+          "buildVersion": "141",
+          "date": "2026-12-21T00:48:07.108000+00:00",
+          "localizedDescription": "Kaynak commit 6e97bc7: Yedekler sunucuda ve Drive'da 3 gün; iOS 4. sürüm: gerçekleşenler, yorum inceleme, haftalık özet, hata günlüğü, takip yorumcuları ve tablet düzeni",
+          "downloadURL": "https://github.com/salihkahveci090/yonetim-masasi-zeus/releases/download/v0.2.41/YonetimMasasi-Native-0.2.41.ipa",
+          "size": 3208836,
           "minOSVersion": "17.0"
         }
       ],

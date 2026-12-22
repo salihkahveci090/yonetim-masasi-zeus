@@ -15,12 +15,12 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.2.49",
-          "buildVersion": "149",
-          "date": "2026-12-21T10:21:31.928000+00:00",
-          "localizedDescription": "Kaynak commit 779f413: Sistem sağlığı kartı, haftalık önbellek temizliği, iptal nedenleri, panelde tek Ayarlar sayfası ve onay sayıları, iPad yan menüsü",
-          "downloadURL": "https://github.com/salihkahveci090/yonetim-masasi-zeus/releases/download/v0.2.49/YonetimMasasi-Native-0.2.49.ipa",
-          "size": 3413066,
+          "version": "0.2.50",
+          "buildVersion": "150",
+          "date": "2026-12-22T22:11:59.982000+00:00",
+          "localizedDescription": "Kaynak commit 0dc58aa: Gereksiz kod kaldırıldı ve telefonda sistem durumu anında gelir: sağlık önbellekte tutulur, değişince saglik olayıyla yayınlanır, uygulama son durumu cihazda saklayıp açılışta hemen gösterir",
+          "downloadURL": "https://github.com/salihkahveci090/yonetim-masasi-zeus/releases/download/v0.2.50/YonetimMasasi-Native-0.2.50.ipa",
+          "size": 3369006,
           "minOSVersion": "17.0"
         }
       ],

@@ -15,12 +15,12 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.2.50",
-          "buildVersion": "150",
-          "date": "2026-12-22T22:11:59.982000+00:00",
-          "localizedDescription": "Kaynak commit 0dc58aa: Gereksiz kod kaldırıldı ve telefonda sistem durumu anında gelir: sağlık önbellekte tutulur, değişince saglik olayıyla yayınlanır, uygulama son durumu cihazda saklayıp açılışta hemen gösterir",
-          "downloadURL": "https://github.com/salihkahveci090/yonetim-masasi-zeus/releases/download/v0.2.50/YonetimMasasi-Native-0.2.50.ipa",
-          "size": 3369006,
+          "version": "0.2.52",
+          "buildVersion": "152",
+          "date": "2026-12-22T22:56:44.628000+00:00",
+          "localizedDescription": "Kaynak commit a4cf86f: iOS testi güncel meşgul metnine uyduruldu",
+          "downloadURL": "https://github.com/salihkahveci090/yonetim-masasi-zeus/releases/download/v0.2.52/YonetimMasasi-Native-0.2.52.ipa",
+          "size": 3277411,
           "minOSVersion": "17.0"
         }
       ],
